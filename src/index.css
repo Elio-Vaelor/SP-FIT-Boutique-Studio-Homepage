@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core Palette */
+  --color-obsidian: #141413;
+  --color-alabaster: #fbf9f5;
+  --color-champagne: #c5a059;
+  --color-on-champagne: #141413;
+  --color-champagne-light: #e9c176;
+  --color-champagne-dark: #775a19;
+
+  /* Light Surfaces & Content */
+  --color-light-primary: #141413;
+  --color-light-on-primary: #ffffff;
+  --color-light-secondary: #775a19;
+  --color-light-error: #ba1a1a;
+  --color-light-background: #fbf9f5;
+  --color-light-surface: #fbf9f5;
+  --color-light-surface-container-lowest: #ffffff;
+  --color-light-surface-container-low: #f5f3ef;
+  --color-light-surface-container: #efeeea;
+  --color-light-surface-container-high: #eae8e4;
+  --color-light-on-surface: #1b1c1a;
+  --color-light-on-surface-variant: #464742;
+  --color-light-outline: #767872;
+  --color-light-outline-variant: #c7c7c0;
+
+  /* Dark Surfaces & Content */
+  --color-dark-surface: #131412;
+  --color-dark-surface-container-lowest: #0e0e0c;
+  --color-dark-surface-container-low: #1b1c1a;
+  --color-dark-surface-container: #1f201e;
+  --color-dark-surface-container-high: #2a2a28;
+  --color-dark-on-surface: #e4e2de;
+  --color-dark-on-surface-variant: #c7c7c0;
+  --color-dark-outline: #90918b;
+  --color-dark-outline-variant: #464742;
+
+  /* Typography */
+  --font-display: "Playfair", Georgia, serif;
+  --font-headline: "Playfair", Georgia, serif;
+  --font-body: "Alata", system-ui, sans-serif;
+  --font-label: "Alata", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+
+  /* Radii */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  /* Transitions */
+  --ease-state: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-media: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "SP FIT (Sculpt Physique)",
+  "description": "Precision personal training, small-group strength coaching, and body transformation in West Austin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
